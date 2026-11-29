@@ -19,6 +19,7 @@ When a post involves measuring rolls or working out lengths, also link the free 
 - Australian English (colour, organise, metre, tonne). Use AUD.
 - Write like an experienced industry rep talking to a shop owner over the bench: plain, direct, a bit of dry humour.
 - Use shop-floor language: edgebander, tape, offcuts, nesting, panel saw, CNC, job sheet.
+- PVC edge tape is rarely used in Australia. Don't build posts around PVC or compare it as a mainstream option.
 - Use short paragraphs and no fluff. Don't start with "In today's fast-paced world".
 
 ## Honesty rules (these protect SEO and reputation)
