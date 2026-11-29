@@ -79,7 +79,7 @@ Setting up a rack is the easy part. Keeping it tidy is where most shops slip. A 
 
 ### A worked example
 
-Say a shop carries 40 colours and someone spends five minutes hunting each time a colour changes. With eight colour changes a day, that's 40 minutes of walking and searching, every day. A labelled rack with a location record turns each of those searches into a short walk.
+Most shops carry 100 or more colours, and with that many rolls, "I'll know it when I see it" stops working. Say someone spends five minutes hunting each time a colour changes. With eight colour changes a day, that's 40 minutes of walking and searching, every day. A labelled rack with a location record turns each of those searches into a short walk.
 
 Your numbers will be different, so count your own colour changes for a week. It's usually more than you'd think.
 
