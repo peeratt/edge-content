@@ -5,10 +5,10 @@ Claude takes the next unticked topic, ticks it off in the same pull request, and
 ## Edgebanding and materials
 - [x] How much edge tape does a cabinet shop really waste?
 - [x] How to work out how much tape is left on a roll
-- [ ] ABS vs PVC vs melamine edge tape: which should you stock?
-- [ ] How to organise edge tape storage in a small workshop
+- [x] How to organise edge tape storage in a small workshop
 - [ ] Why running out of edge tape mid-job costs more than you think
 - [ ] Matching edge tape to board colours: avoiding the wrong-roll mistake
+- [ ] Edge tape lifting or peeling: common causes to check
 
 ## Running a lean workshop
 - [ ] Lean manufacturing for cabinet shops: where to start
