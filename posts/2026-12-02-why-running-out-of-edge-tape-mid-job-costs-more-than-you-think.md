@@ -22,12 +22,11 @@ Running out of edge tape mid-job costs far more than the price of a roll. The re
 
 It usually goes like this. The job is cut, the panels are at the edgebander, and halfway through the stack the roll runs out. Someone checks the rack. There's a part roll of the right colour, but it's 20 metres short of what's needed. Nobody else in the shop has it in stock.
 
-Now you've got choices, and none of them are good:
+Now you've got three options, and none of them are good:
 
-- Switch the bander to another job and come back later.
-- Pay for a courier or drive to the supplier yourself.
-- Edge the rest with a "close enough" colour and hope the client doesn't notice.
-- Push the install back.
+1. **Drive to the supplier, or get it delivered.** Either someone's off the floor for half the day, or you're paying freight to rush one roll.
+2. **Call the client and push the install back.** Nobody enjoys making that call.
+3. **Drive to your mate's cabinet shop and ask to borrow a roll.** Fine once. By the third favour this week, you're standing in their doorway looking like an idiot.
 
 ## Where does the money go?
 
