@@ -7,7 +7,7 @@ Claude takes the next unticked topic, ticks it off in the same pull request, and
 - [x] How to work out how much tape is left on a roll
 - [x] How to organise edge tape storage in a small workshop
 - [x] Why running out of edge tape mid-job costs more than you think
-- [ ] Matching edge tape to board colours: avoiding the wrong-roll mistake
+- [x] Matching edge tape to board colours: avoiding the wrong-roll mistake
 - [ ] Edge tape lifting or peeling: common causes to check
 
 ## Running a lean workshop
