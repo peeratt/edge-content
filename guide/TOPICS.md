@@ -11,7 +11,7 @@ Claude takes the next unticked topic, ticks it off in the same pull request, and
 - [x] Edge tape lifting or peeling: common causes to check
 
 ## Running a lean workshop
-- [ ] Lean manufacturing for cabinet shops: where to start
+- [x] Lean manufacturing for cabinet shops: where to start
 - [ ] 5S for a joinery workshop, explained without the jargon
 - [ ] Labelling everything: how QR labels cut search time
 - [ ] Reducing rework in cabinet production
