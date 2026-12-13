@@ -13,7 +13,7 @@ Claude takes the next unticked topic, ticks it off in the same pull request, and
 ## Running a lean workshop
 - [x] Lean manufacturing for cabinet shops: where to start
 - [x] 5S for a joinery workshop, explained without the jargon
-- [ ] Labelling everything: how QR labels cut search time
+- [x] Labelling everything: how QR labels cut search time
 - [ ] Reducing rework in cabinet production
 - [ ] Offcut management: keep, sell or bin?
 
