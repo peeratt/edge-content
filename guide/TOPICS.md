@@ -8,12 +8,12 @@ Claude takes the next unticked topic, ticks it off in the same pull request, and
 - [x] How to organise edge tape storage in a small workshop
 - [x] Why running out of edge tape mid-job costs more than you think
 - [x] Matching edge tape to board colours: avoiding the wrong-roll mistake
-- [ ] Edge tape lifting or peeling: common causes to check
+- [x] Edge tape lifting or peeling: common causes to check
 
 ## Running a lean workshop
-- [ ] Lean manufacturing for cabinet shops: where to start
-- [ ] 5S for a joinery workshop, explained without the jargon
-- [ ] Labelling everything: how QR labels cut search time
+- [x] Lean manufacturing for cabinet shops: where to start
+- [x] 5S for a joinery workshop, explained without the jargon
+- [x] Labelling everything: how QR labels cut search time
 - [ ] Reducing rework in cabinet production
 - [ ] Offcut management: keep, sell or bin?
 
