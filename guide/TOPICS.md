@@ -15,7 +15,7 @@ Claude takes the next unticked topic, ticks it off in the same pull request, and
 - [x] 5S for a joinery workshop, explained without the jargon
 - [x] Labelling everything: how QR labels cut search time
 - [x] Reducing rework in cabinet production
-- [ ] Offcut management: keep, sell or bin?
+- [x] Offcut management: keep, sell or bin?
 
 ## Shop business
 - [ ] How to cost edgebanding accurately in your quotes
