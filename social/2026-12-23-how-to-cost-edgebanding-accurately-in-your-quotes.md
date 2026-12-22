@@ -3,14 +3,14 @@
 ## Instagram
 Your edging line is probably covering the cheap part.
 
-On a typical kitchen, the tape might cost $70. Running 200 edges through the edgebander costs a lot more than that in labour.
+On a typical kitchen, the tape might cost under $60. Running 200 edges through the edgebander costs a lot more than that in labour.
 
 To cost it properly, add up:
-1. Tape, from the cutlist
-2. Trim and start-up allowance
-3. Glue
-4. Time to run every edge
-5. Colour changes
+1. Tape, from your software's report
+2. Glue
+3. Time to run every edge
+4. Tape colour changes
+5. Glue colour changes (white on white, clear on woodgrain)
 6. The rest of any one-off roll
 
 Then check a few finished jobs against the quote, and adjust.
@@ -20,7 +20,7 @@ Full worked example on the blog (link in bio).
 #cabinetmaker #joinery #cabinetmaking #edgebanding #quoting #smallbusinessaustralia #woodworkingaustralia
 
 ## Facebook
-How do you price edgebanding in your quotes? A lot of shops lump it in with materials, but the tape is the cheap bit. The time to load, feed and change rolls is where the money goes.
+How do you price edgebanding in your quotes? A lot of shops lump it in with materials, but the tape is the cheap bit. The time to load, feed, swap rolls and change glue colours is where the money goes.
 
 We've put together a plain guide with a worked kitchen example, a quick per-metre rate you can work out from your own jobs, and how to handle one-off colours without wearing the cost.
 

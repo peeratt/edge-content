@@ -1,114 +1,115 @@
 ---
 title: "How to cost edgebanding accurately in your quotes"
-description: "Cost edgebanding from the cutlist, not a guess: tape plus trim allowance, glue, machine time and colour changes. A worked kitchen example inside."
+description: "Cost edgebanding properly: tape from your software's report, plus glue, machine time, and tape and glue colour changes. A worked kitchen example inside."
 date: 2026-12-23
 slug: how-to-cost-edgebanding-accurately-in-your-quotes
 category: Shop business
 tags: [quoting, edgebanding, edge tape, margins, costing]
 faq:
-  - q: "How much extra edge tape should I allow per job?"
-    a: "Allow a fixed amount per edge for the overhang at each end, then a small percentage on top for start-up pieces and mistakes. Measure what your own edgebander actually uses rather than copying someone else's figure."
+  - q: "Does my cabinet software work out how much edge tape a job needs?"
+    a: "Most cabinet design software reports edge tape in metres for each colour. Check whether that figure includes an allowance for trimming, and spot-check it against a few real rolls."
   - q: "Should I quote edgebanding per metre or per edge?"
     a: "Per metre is quicker and works well for typical cabinetwork. Per edge is fairer when a job has lots of small parts, because handling time depends more on the number of edges than their length."
+  - q: "Why do glue colour changes matter when quoting?"
+    a: "Running white glue on white tape and clear or natural glue on woodgrain means changing glue between colours. That's machine time nobody's edging parts, so it belongs in the quote."
   - q: "How do I charge for a colour of edge tape I'll only use once?"
     a: "Charge for the part of the roll you don't expect to use again, or add a set minimum charge for special-order colours. Tell the client up front so it isn't a surprise."
-  - q: "How often should I update my edgebanding rates?"
-    a: "Check them whenever a tape invoice changes and do a proper review at least every six months. Comparing a few finished jobs against their quotes will show you quickly if the rate has drifted."
 ---
 
-To cost edgebanding accurately, work it out from the cutlist: total metres of each tape, plus an allowance for trimming and start-up, plus glue, plus the machine and labour time to run every edge, plus any colour changes. Add those up and you've got a real number for the quote instead of a gut-feel line. The bit most shops miss isn't the tape. It's the time.
+To cost edgebanding accurately, start with the tape metres your cabinet software already gives you, then add glue, the machine and labour time to run every edge, and the time spent changing tape and glue colours. Add those up and you've got a real number for the quote instead of a gut-feel line. The bit most shops miss isn't the tape. It's the time.
 
 ## Why does edgebanding get under-quoted?
 
-Because it looks cheap. A metre of 1mm white tape costs very little, so it's easy to fold it into "materials" and move on.
+Because it looks cheap. Most Aussie shops run 1mm tape on nearly everything, and a metre of it costs very little, so it's easy to fold into "materials" and move on.
 
-But the tape is the smallest part of the cost. Somebody has to load the edgebander, feed every part, change rolls between colours, clean up the glue pot and fix the odd edge that didn't take. On a busy kitchen job that adds up to hours, and hours are where margin goes missing.
+But the tape is the smallest part of the cost. Somebody has to load the edgebander, feed every part, swap rolls between colours, change the glue, clean up and fix the odd edge that didn't take. On a busy kitchen job that adds up to hours, and hours are where margin goes missing.
 
 ## What goes into the cost of edgebanding?
 
 Six things, and you need all of them:
 
-- **Tape:** the total length of each colour and thickness, from the cutlist.
-- **Allowance:** the overhang at each end of every edge, plus start-up pieces, test runs and the odd mistake.
+- **Tape:** metres of each colour, straight from your software's report.
 - **Glue:** if you run unglued tape with hot-melt, there's glue in every metre.
 - **Running time:** loading, feeding and stacking parts, edge by edge.
-- **Setups and colour changes:** swapping rolls, adjusting for thickness, running a test piece.
+- **Tape colour changes:** swapping rolls and running a test piece.
+- **Glue colour changes:** white glue on white tape, clear or natural on woodgrain.
 - **Leftover stock:** the part of a special-order roll you may never use again.
 
-## How do you work out how much tape a job needs?
+## Where do the tape numbers come from?
 
-Start with the edged length straight from your cutlist or cabinet software. Most programs will give you a total for each edge type.
+You shouldn't need to work them out by hand. The cabinet software you draw the job in will usually give you an edge tape total in metres for each colour, right alongside the board list.
 
-Then add two allowances:
+Two things are worth checking once:
 
-1. **A fixed amount per edge** for the tape that overhangs each end and gets trimmed off. Count edges, not parts.
-2. **A small percentage on top** for start-up pieces, test runs and the edge that has to be redone.
+1. **Does the figure include trimming?** Tape overhangs each end of every edge and gets trimmed off. Many programs let you set an allowance for that. Find out whether yours is on, and what it's set to.
+2. **Does it match reality?** Measure a roll before and after a couple of jobs and compare that with the report. If they're close, trust the software. If not, adjust the allowance.
 
-What those numbers should be depends on your machine and your crew, so measure it. Measure a roll before and after a few jobs and compare that with what the cutlist said. That gives you your own allowance, which beats anything off the internet. Our [free roll calculator](https://edgemanagementapp.com/edge-banding-calculator) works out what's left on a roll from its measurements, no account needed.
+Our [free roll calculator](https://edgemanagementapp.com/edge-banding-calculator) works out what's left on a roll from its measurements, no account needed.
 
 ## What does that look like on a real job?
 
-Say you're quoting a kitchen with white carcasses and woodgrain doors. These are example figures, so swap in your own.
+Say you're quoting a kitchen with white carcasses and woodgrain doors, all in 1mm tape. These are example figures, so swap in your own.
 
-- Carcass edges: 84 m of 1mm white over 120 edges.
-- Door and panel edges: 26 m of 2mm woodgrain over 80 edges.
-- Allowance: 50mm per edge, plus 5% on top.
-- Tape: $0.40 a metre for the white and $1.10 a metre for the woodgrain.
-- Running time: 45 seconds an edge, including handling.
+- Software report: 94 m of white and 31 m of woodgrain, trim allowance included.
+- Tape: $0.40 a metre for white and $0.70 a metre for woodgrain.
+- Running time: 200 edges at 45 seconds each, including handling.
+- Changes: one tape colour change (10 minutes) and one glue change from white to clear (20 minutes).
 - Shop rate: $85 an hour.
 
 | Line | Working | Cost |
 |---|---|---|
-| 1mm white tape | 84 m + 6 m + 4.5 m = 94.5 m at $0.40 | $37.80 |
-| 2mm woodgrain tape | 26 m + 4 m + 1.5 m = 31.5 m at $1.10 | $34.65 |
+| White tape | 94 m at $0.40 | $37.60 |
+| Woodgrain tape | 31 m at $0.70 | $21.70 |
 | Glue | Example allowance | $10.00 |
-| Running time | 200 edges at 45 seconds = 2.5 hours at $85 | $212.50 |
-| Colour changes | 2 changes at 10 minutes = 20 minutes at $85 | $28.33 |
-| **Total** | | **$323.28** |
+| Running time | 2.5 hours at $85 | $212.50 |
+| Tape and glue changes | 30 minutes at $85 | $42.50 |
+| **Total** | | **$324.30** |
 
-Look at where the money is. The tape comes to about $72. The labour comes to about $240.
+Look at where the money is. The tape comes to under $60. The labour comes to $255.
 
 If your quote has a single "edging" line that's mostly tape, you're probably covering the cheap part and giving away the expensive part.
+
+## Why do glue colour changes add up?
+
+Because a glue change means the edgebander is running but not edging any parts. Using white glue on white tape and clear or natural glue on woodgrain gives a cleaner glue line, but every switch between them costs you time.
+
+How long it takes depends on your machine and glue system, so time it once and use that figure. Your machine's manual is the place to check the right way to change over.
+
+Two ways to keep it under control:
+
+- **Batch by colour.** Run all the white parts across several jobs, then all the woodgrain, so you change glue once instead of three times.
+- **Quote the change.** If a small job needs its own glue change, put that time in the price.
 
 ## Should you quote edgebanding per metre or per edge?
 
 Either can work, as long as the rate comes from real numbers.
 
-**Per metre** is quick. Divide the job total by the edged length: $323.28 over 110 m is about $2.94 a metre. Keep separate rates for 1mm and 2mm, because thicker tape usually costs more and may run slower.
+**Per metre** is quick. Divide the job total by the edged length. If the example kitchen had 110 m of edges before trim allowance, $324.30 works out at about $2.95 a metre. Keep a separate rate for thicker or specialty tape, because it usually costs more and can run slower.
 
-**Per edge** suits jobs with lots of small parts. A drawer front and a tall pantry side take a similar time to load, even though one has four times the tape. If your jobs swing between big panels and fiddly parts, a per-edge rate keeps you honest.
-
-Plenty of shops use per metre for standard work and switch to per edge when the cutlist is full of small pieces.
+**Per edge** suits jobs with lots of small parts. A drawer front and a tall pantry side take a similar time to load, even though one has four times the tape.
 
 ## How do you price a one-off colour?
 
 Carefully. If the client picks a colour you'll never use again, you may buy a full roll for 30 m of work.
 
-Say that 2mm woodgrain only comes in 100 m rolls at $110. The job uses 31.5 m, so 68.5 m is left on the shelf. If you can't see that colour coming back soon, charge for the roll or a set minimum for special-order tape. Tell the client before they sign off, not on the invoice.
+Say that woodgrain only comes in 100 m rolls at $70. The job uses 31 m, so 69 m is left on the shelf. If that colour won't come back soon, charge for the roll or a set minimum for special-order tape, and tell the client before they sign off.
 
 ## How do you keep the numbers honest?
 
-Check a few jobs after they're done.
-
-1. Measure the rolls before and after the job.
-2. Compare the tape used with the quote, including allowance.
-3. Time a batch on the edgebander, from loading the first part to stacking the last.
-4. Adjust your allowance or running time if they're off.
-
-Do it whenever a tape invoice goes up, and do a proper check every six months. It takes an afternoon and it tells you whether your edging line is making money or quietly losing it.
+Check a few finished jobs against their quotes. Time a batch on the edgebander from loading the first part to stacking the last, including any glue change. Do it whenever a tape invoice goes up, and properly every six months.
 
 ## FAQ
 
-**How much extra edge tape should I allow per job?**
-Allow a fixed amount per edge for the overhang at each end, then a small percentage on top for start-up pieces and mistakes. Measure what your own edgebander actually uses rather than copying someone else's figure.
+**Does my cabinet software work out how much edge tape a job needs?**
+Most cabinet design software reports edge tape in metres for each colour. Check whether that figure includes an allowance for trimming, and spot-check it against a few real rolls.
 
 **Should I quote edgebanding per metre or per edge?**
 Per metre is quicker and works well for typical cabinetwork. Per edge is fairer when a job has lots of small parts, because handling time depends more on the number of edges than their length.
 
+**Why do glue colour changes matter when quoting?**
+Running white glue on white tape and clear or natural glue on woodgrain means changing glue between colours. That's machine time nobody's edging parts, so it belongs in the quote.
+
 **How do I charge for a colour of edge tape I'll only use once?**
 Charge for the part of the roll you don't expect to use again, or add a set minimum charge for special-order colours. Tell the client up front so it isn't a surprise.
-
-**How often should I update my edgebanding rates?**
-Check them whenever a tape invoice changes and do a proper review at least every six months. Comparing a few finished jobs against their quotes will show you quickly if the rate has drifted.
 
 If measuring rolls by hand sounds like a chore, [Edge Management App](https://edgemanagementapp.com) helps you measure what's left on each roll and keep track of your tape stock.
