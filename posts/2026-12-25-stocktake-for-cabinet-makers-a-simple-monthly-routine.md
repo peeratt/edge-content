@@ -25,8 +25,8 @@ Because the year-end count is too late to be useful. By June you've already reor
 A monthly count does three jobs:
 
 - **Stops double orders.** You know what's on the rack before you ring the supplier.
-- **Shows where stock goes.** If you bought 20 sheets and used 12 on jobs, you want to know where the other 8 went.
-- **Makes the year-end figure easy.** Your accountant gets a number backed by twelve counts, not one rushed afternoon.
+- **Shows where stock goes.** Bought 20 sheets and used 12? You want to know where the other 8 went.
+- **Makes the year-end figure easy.** Twelve counts beat one rushed afternoon.
 
 ## What should you count each month?
 
@@ -41,23 +41,23 @@ Not everything. Count by value and by how much it hurts to run out.
 | Screws, dowels, small fixings | Quarterly | Rough box count |
 | Offcuts | Only if you sell or reuse them | Sheets or square metres by decor |
 
-If a line is cheap and you'd never stop a job for it, move it to the quarterly list.
+Cheap and never job-stopping? Move it to the quarterly list.
 
 ## How do you run the count in about an hour?
 
-Pick the last Friday of the month, or whatever day is quietest. Then work through the same steps every time.
+Pick the quietest day of the month and work through the same steps every time.
 
 1. **Hold deliveries.** Anything that arrives during the count waits by the door, so nothing gets counted twice.
 2. **Count in a fixed order.** Board racks first, then edge tape, then hardware, then consumables. Same order every month, so nobody skips a bay.
 3. **Use one sheet or one app.** The same list, in rack order, every time. A fresh blank page each month is how things get missed.
-4. **Two people for board.** One counts, one writes. Big stacks are easy to miscount on your own.
+4. **Two people for board.** One counts, one writes.
 5. **Record part rolls in metres.** "Half a roll" means nothing next month. A length does.
 6. **Compare with last month.** Last count, plus deliveries, minus what jobs used, should roughly equal this count. Big gaps get a note.
 7. **Reorder straight away.** Anything under its minimum goes on the order before you leave the rack.
 
 ## How do you count part rolls of edge tape?
 
-This is where most counts fall apart. A rack full of part rolls looks like plenty until you need 60 metres of one colour.
+This is where most counts fall apart. A rack of part rolls looks like plenty until you need 60 metres of one colour.
 
 Measure the outside diameter of the roll and the core, and you can work out the length from the tape's thickness. Our [free roll calculator](https://edgemanagementapp.com/edge-banding-calculator) does the maths with no account needed, and there's a full walkthrough in [how to work out how much tape is left on a roll](https://edgemanagementapp.com/blog/how-to-work-out-how-much-edge-tape-is-left-on-a-roll).
 
@@ -69,7 +69,7 @@ Here's a worked example. Say your count shows this for one white:
 - Expected now: 130 m
 - Counted: 95 m
 
-That's 35 m unaccounted for. It could be trim waste, test pieces, a part roll sitting at the edgebander, or a job report that undercounted. Don't solve it on the spot. Write it down, and if the same colour comes up short three months running, it's worth looking into.
+That's 35 m unaccounted for. It could be trim waste, test pieces, a roll left at the edgebander or a job report that undercounted. Don't solve it on the spot. Write it down, and if the same colour comes up short three months running, it's worth looking into.
 
 ## What about the end-of-year stocktake?
 
@@ -79,12 +79,18 @@ Some small businesses can use the ATO's [simpler trading stock rules](https://ww
 
 We're not accountants, so ask yours which rules apply to your shop and how they want the numbers.
 
+## What if your stock is already tracked live?
+
+Then most of the counting is already done. If every roll is labelled and the app is updated whenever tape comes in or goes out, the quantities on screen are your stocktake: metres per colour, part rolls included, no clipboard needed.
+
+The monthly routine then shrinks to a quick check that what's on screen matches what's on the rack, plus whatever you still track on paper.
+
 ## How do you keep the routine going?
 
-Most monthly stocktakes die by March. A few things help:
+Most monthly stocktakes die by March. To keep yours going:
 
-- **Put it in the calendar** as a recurring job, not a "when we get a chance" task.
-- **Give one person ownership.** They don't have to count everything, but they make sure it happens.
+- **Put it in the calendar** as a recurring job.
+- **Give one person ownership.** They make sure it happens.
 - **Label the racks.** Bay numbers on the racks, and labels on rolls showing colour and length, make counting faster and stop arguments about what's what.
 - **Set minimums.** Every counted line gets a reorder point. Without one, the count is just a list.
 
@@ -102,4 +108,4 @@ That depends on your business and how much your stock changed. The ATO has simpl
 **How do I count part rolls of edge tape?**
 Record each part roll as an estimated length in metres, not as a fraction of a roll. You can work it out from the roll's outside diameter, core size and tape thickness.
 
-If counting part rolls is the slowest bit of your stocktake, [Edge Management App](https://edgemanagementapp.com) keeps each roll's remaining length and rack location in one place, so the edge tape part of the count gets a lot quicker.
+If counting part rolls is the slowest bit of your stocktake, [Edge Management App](https://edgemanagementapp.com) keeps your edge tape quantities live, roll by roll, so that part of the count is done before you start.
