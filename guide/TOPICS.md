@@ -20,7 +20,7 @@ Claude takes the next unticked topic, ticks it off in the same pull request, and
 ## Shop business
 - [x] How to cost edgebanding accurately in your quotes
 - [x] Stocktake for cabinet makers: a simple monthly routine
-- [ ] Hiring your first workshop manager
+- [x] Hiring your first workshop manager
 - [ ] Signs your joinery shop has outgrown spreadsheets
 
 ## Machinery and software
